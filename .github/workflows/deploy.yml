@@ -24,3 +24,4 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./site
+本页面用于验证GitHub Actions自动部署。
