@@ -1,0 +1,15 @@
+# 站点名称（必填）
+site_name: 我的文档
+# 站点访问地址（GitHub Pages 格式）
+site_url: https://zgws303.github.io/my-docs/
+# 导航菜单
+nav:
+  - 首页: index.md
+  - 关于: about.md
+  - 使用指南: guide.md
+  - API 说明: api.md
+# 主题（默认 mkdocs 主题，也可以换成 material）
+theme:
+  name: mkdocs
+# 仓库链接（可选）
+repo_url: https://github.com/zgws303/my-docs
